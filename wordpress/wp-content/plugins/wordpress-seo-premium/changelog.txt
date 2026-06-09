@@ -1,0 +1,6 @@
+*** Yoast SEO premium Changelog ***
+
+
+2026-05-27 - version 27.7
+* update -  Bumps the minimum required version of Yoast SEO to 27.7.
+
